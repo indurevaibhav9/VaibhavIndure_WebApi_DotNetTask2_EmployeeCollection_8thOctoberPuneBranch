@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36414.22
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WebApi_DotNetTask2_EmployeeCollection", "WebApi_DotNetTask2_EmployeeCollection\WebApi_DotNetTask2_EmployeeCollection.csproj", "{FC5B151A-B69C-4FB4-85E9-5ED8967B3585}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WebAPI_ConsoleClient", "..\WebAPI_ConsoleClient_Demo\WebAPI_ConsoleClient_Demo\WebAPI_ConsoleClient.csproj", "{409D89DC-6062-1666-8D15-281C632F5DD7}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{FC5B151A-B69C-4FB4-85E9-5ED8967B3585}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FC5B151A-B69C-4FB4-85E9-5ED8967B3585}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FC5B151A-B69C-4FB4-85E9-5ED8967B3585}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FC5B151A-B69C-4FB4-85E9-5ED8967B3585}.Release|Any CPU.Build.0 = Release|Any CPU
+		{409D89DC-6062-1666-8D15-281C632F5DD7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{409D89DC-6062-1666-8D15-281C632F5DD7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{409D89DC-6062-1666-8D15-281C632F5DD7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{409D89DC-6062-1666-8D15-281C632F5DD7}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {68631E68-B0D7-4E3E-B74E-B6B3DF8B6617}
+	EndGlobalSection
+EndGlobal
